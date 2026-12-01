@@ -14,7 +14,8 @@ public class Product {
 	public Product(String productName, int price) {
 		this.productName = productName;
 		this.price = price;
-	}
+	}	
+
 	
 	//객체 생성 이후 상품을 추가하는 메서드 변도필요시...(편리성을 위해)
 //	public void inserProduct(String product) {}
@@ -22,7 +23,7 @@ public class Product {
 	// 상품 출력
 	public void printProduct() {
 		System.out.print(productName + " : " + price + "원 / ");
-	}
+	} 
 
 	// 상품명 가져오기
 	public String getProductName() {

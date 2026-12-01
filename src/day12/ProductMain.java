@@ -20,7 +20,7 @@ public class ProductMain {
 		String ok = "y";
 		while(!ok.equals("n")) {
 			System.out.println("주문하시겠습니까? (y/n)");
-			ok = scan.next();
+			ok = scan.next(); 
 			
 			if(ok.toLowerCase().equals("y")) {
 				// 주문 시...

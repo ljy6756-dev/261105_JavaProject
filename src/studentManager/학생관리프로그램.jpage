@@ -25,3 +25,5 @@
   R : read = 읽기 (리스트 보기)
   U : update = 수정(번호, 이름 등)
   D : delete = 삭제
+  
+  

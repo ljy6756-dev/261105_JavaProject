@@ -2,6 +2,8 @@ package studentManager;
 
 import java.util.Scanner;
 
+import examStudentManager.StudentController;
+
 public class StudentMain {
 
 	public static void main(String[] args) {

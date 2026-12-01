@@ -134,12 +134,23 @@ public class Student {
         return subjects[i];
     }
 
+	public String getStudentNum() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	public void printStudent() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	public void printCourse() {
+		// TODO Auto-generated method stub
+		
+	}
+
 }
 
-
-// ==================================
-// 수강 클래스 Subject
-// ==================================
 
 class Subject {
 
@@ -171,5 +182,10 @@ class Subject {
         System.out.println("강사명 : " + teacher);
 
     }
+
+	public String getSubjectCode() {
+		// TODO Auto-generated method stub
+		return null;
+	}
 
 }
