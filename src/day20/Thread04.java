@@ -49,7 +49,7 @@ class Hong extends Thread{
 	@Override
 	public void run() {
 		System.out.println("홍길동님 > 10000원 입금 시작");	
-		Thread04.mybank.saveMoney(10000);
+//		Thread04.mybank.saveMoney(10000);
 //		System.out.println("잔액 : "+Thread04.mybank.getMoney());
 		System.out.println("입금 종료");
 		}
